@@ -1,9 +1,9 @@
-Trimnes is:
+Trimness is:
 * an **open source project** licensed under the Apache License 2.0
 * a GitHub repository available at https://github.com/trimou/trimness
 * a practical and extensible tool to build a **lightweight service to render templates**
 
-Trimnes is NOT:
+Trimness is NOT:
 * a hype-driven silver bullet
 * an application server nor a deployable application
 
