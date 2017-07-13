@@ -4,7 +4,7 @@ Trimness is:
 * a practical and extensible tool to build a **lightweight service to render templates**
 
 Trimness is NOT:
-* a hype-driven silver bullet
+* a silver bullet framework/library
 * an application server nor a deployable application
 
 It is good e.g. to: 
@@ -16,7 +16,7 @@ It is built on several open source projects:
 * [Weld](http://weld.cdi-spec.org) (CDI component model, extensibility)
 * [Vert.x](http://vertx.io) (web server, routing, event bus)
 
-In a nutshell: the business of Trimness is to expose API to render templates.
+In a nutshell: the business of Trimness is to render templates using a clear API.
 So far there are two ways to send a "render request" to Trimness: 
 
 1. HTTP endpoints
